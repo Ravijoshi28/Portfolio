@@ -147,7 +147,7 @@ const PROJECTS_DATA = [
         "/Notification_service.png"
   },
   {
-    slug: "factoryops-ai",
+    slug: "factoryops_ai",
     title: "FactoryOps AI",
     subtitle: "AI-Powered Factory Operations Platform",
     description:
