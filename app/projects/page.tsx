@@ -9,6 +9,7 @@ const projects = [
   { name: "BeatSync", slug: "beatsync", category: "MUSIC / REAL-TIME", description: "Music and conversation in one place, with custom playback controls and live social chat.", image: "/spotify.png", tags: ["React", "Socket.IO", "Clerk"] },
   { name: "EchoChat", slug: "echochat", category: "COMMUNICATION / FULL-STACK", description: "A responsive messaging experience built around instant conversations and WebSocket connectivity.", image: "/chatapp.png", tags: ["React", "Express", "MongoDB"] },
   { name: "Kubernetes-Practice", slug: "practice", category: "Practice / CLOUD / KUBERNETES", description: "A link shortner that can take custom words. Also has a click counter Optmized with redis and other functionalities .", image: "/practice.png", tags: ["Next.js", "Express", "Postgre"] },
+  { name: "FactoryOps AI", slug: "factoryops-ai", category: "MANUFACTURING / AI / FULL-STACK", description: "An AI-powered factory operations platform for monitoring production and streamlining shop-floor workflows.", image: "/Notification_service.png", tags: ["AI", "Next.js", "Factory Operations", "Demo Available"] },
   {name:"EzNotification",slug:"EzNotification",category:"DEVELOPER TOOLS / NOTIFICATIONS",description:"A unified notification service that helps developers integrate email and web-push delivery through one streamlined workflow.",image:"/Notification_service.png",tags:["Next.js","Express","PostgreSQL","Prisma","Demo Available"]}
 
 ];

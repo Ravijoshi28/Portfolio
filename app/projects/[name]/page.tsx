@@ -146,6 +146,25 @@ const PROJECTS_DATA = [
     image:
         "/Notification_service.png"
   },
+  {
+    slug: "factoryops-ai",
+    title: "FactoryOps AI",
+    subtitle: "AI-Powered Factory Operations Platform",
+    description:
+      "An AI-powered platform designed to help teams monitor factory operations and improve production workflows.",
+    fullDescription:
+      "FactoryOps AI brings factory operations into a single experience, helping teams understand production activity and make informed operational decisions. Watch the product demo to see the platform in action.",
+    techStack: ["AI", "Next.js", "Factory Operations"],
+    highlights: [
+      "AI-assisted factory operations workflows",
+      "Production monitoring and operational insights",
+      "Product walkthrough available as a recorded demo",
+    ],
+    github: "https://github.com/Ravijoshi28/FactoryOps_AI",
+    liveDemo: "",
+    demoVideo: "/FactoryOps_Product_Demo_Edited.mp4",
+    image: "/",
+  },
 ];
 
 interface PageProps {
